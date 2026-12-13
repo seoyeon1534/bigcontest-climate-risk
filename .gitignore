@@ -1,0 +1,21 @@
+# 원본 보관 폴더: 대회 제공 데이터(신한카드·SKT), 반출 데이터, 팀 인수인계 묶음이 섞여 있어 통째로 올리지 않음.
+# 공개할 파일은 code/, notebooks/, results/, images/ 등으로 골라서 복사한다.
+제출용/
+
+# 혹시 복사해 오더라도 올리지 않을 것
+*.7z
+*.zip
+*.gpkg
+*.nc
+*.tif
+CLAUDE.md
+_notion_files.json
+_staging/
+__pycache__/
+.ipynb_checkpoints/
+
+# 추가 (포트폴리오 정리)
+code/입력/
+입력/
+*.parquet
+_out/
