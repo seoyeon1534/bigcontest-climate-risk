@@ -12,7 +12,7 @@
 
 ![분석 파이프라인](images/p09_pipeline.png)
 
-**최종 보고서**: [report/final_report.pdf](report/final_report.pdf) (34쪽)
+**최종 보고서**: [report/final_report.pdf](report/final_report.pdf) (34쪽) · **대시보드**: [bigcontest-da-yeonguso.netlify.app](https://bigcontest-da-yeonguso.netlify.app/)
 
 ## 1. 문제 정의
 
