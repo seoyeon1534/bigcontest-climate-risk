@@ -19,3 +19,5 @@ code/입력/
 입력/
 *.parquet
 _out/
+
+_work/

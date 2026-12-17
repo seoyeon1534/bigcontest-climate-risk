@@ -10,9 +10,11 @@
 |---|---|---|---|
 | 2026-09-08 ~ 10-26 | 5인 팀 / **주담당: 맞춤형 액션플랜·기대효과 (결과보고서 Ⅳ장 02~03, 27~33쪽)** | 신한카드·SKT 대회 제공 데이터, 기상청 500m 격자, 소상공인 상가정보, VWorld 등 (아래 2절) | Python (pandas, numpy, statsmodels), PPML, Monte Carlo, ML |
 
-![분석 파이프라인](images/p09_pipeline.png)
+![지원 앱 프로토타입: 상권 등급 → 미리 대비하기 → 피해 입었을 때 → 상권 맞춤 서비스](images/prototype_flow.png)
 
-**최종 보고서**: [report/final_report.pdf](report/final_report.pdf) (34쪽)
+*액션플랜을 앱 화면으로 옮긴 콘셉트 프로토타입. 147개 상권 중 하나를 고르면 실제 분석 등급(폭염·호우)과 취약 요인이 나오고, 맞는 지원 정책과 피해 후 절차로 이어진다.*
+
+**📊 [프로토타입 데모](https://seoyeon1534.github.io/bigcontest-climate-risk/)** (147개 상권 실제 등급 반영 · 지원 정책·행사는 예시) · **📄 최종 보고서**: [report/final_report.pdf](report/final_report.pdf) (34쪽)
 
 ## 1. 문제 정의
 
@@ -23,6 +25,8 @@
 ![극한기후 영향 개요](images/p04_overview.png)
 
 ## 2. 데이터와 접근
+
+![분석 파이프라인](images/p09_pipeline.png)
 
 **데이터 출처** (7쪽)
 
@@ -102,7 +106,8 @@ code/                        H·S·IR·E·A·Risk·등급화 산출 및 자동�
 notebooks/modeling_final.ipynb   팀 모델링 노트북 (카드 거래 단위 출력은 삭제, 경로 익명화)
 results/                     상권 단위 최종 지표·등급 CSV (카드·SKT 원자료 제외)
   지표_HESA/  위험도_등급/  취약상권_특성/  실현영향_회복탄력성/
-images/                      README용 보고서 이미지
+images/                      README용 보고서 이미지, 프로토타입 캡처
+docs/index.html              지원 앱 콘셉트 프로토타입 (147개 상권 등급 내장, GitHub Pages로 공개)
 ```
 
 - 전체 재현은 대회 제공 데이터(신한카드·SKT)가 없어 불가능합니다.
