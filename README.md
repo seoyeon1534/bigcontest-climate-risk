@@ -12,7 +12,11 @@
 
 ![분석 파이프라인](images/p09_pipeline.png)
 
-**최종 보고서**: [report/final_report.pdf](report/final_report.pdf) (34쪽) · **대시보드**: [bigcontest-da-yeonguso.netlify.app](https://bigcontest-da-yeonguso.netlify.app/)
+**최종 보고서**: [report/final_report.pdf](report/final_report.pdf) (34쪽) · **대시보드**: [bigcontest-da-yeonguso.netlify.app](https://bigcontest-da-yeonguso.netlify.app/) · **앱 프로토타입**: [seoyeon1534.github.io/bigcontest-climate-risk](https://seoyeon1534.github.io/bigcontest-climate-risk/)
+
+![앱 프로토타입 화면](images/prototype_screen.png)
+
+> 제안한 액션플랜을 점주용 앱 화면으로 옮겨 본 **콘셉트 프로토타입**입니다(실제 서비스 아님). 상권 등급은 분석 결과 147개 상권 값이고, 지원 정책·행사 내용은 예시입니다.
 
 ## 1. 문제 정의
 
